@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+*.rar
+Modbus Poll*/
+Modbus Slave/
+.env
